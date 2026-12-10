@@ -1,0 +1,29 @@
+{
+  "name": "camunda-modeler-plugin-16-colors",
+  "version": "1.0.0",
+  "description": "Paleta de 16 cores fixas para o Camunda Modeler",
+  "main": "index.js",
+  "scripts": {
+    "client": "webpack",
+    "imagens": "node scripts/gerar-imagens.js"
+  },
+  "keywords": [
+    "camunda",
+    "camunda-modeler",
+    "camunda-modeler-plugin",
+    "bpmn",
+    "bpmn-js",
+    "color-picker"
+  ],
+  "author": "Sérgio Soares",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SergioS0ares/camunda-modeler-plugin-16-colors.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "camunda-modeler-plugin-helpers": "^1.7.0",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0"
+  }
+}

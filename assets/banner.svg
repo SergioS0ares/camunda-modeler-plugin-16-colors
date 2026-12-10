@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Paleta 16 cores: mais opções no pincel do Camunda Modeler">
+<defs>
+<linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171a26"/><stop offset="1" stop-color="#0d0f16"/></linearGradient>
+<clipPath id="moldura"><rect width="900" height="260" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#moldura)">
+<rect width="900" height="260" fill="url(#fundo)"/>
+<rect x="0.00" y="252" width="60.50" height="8" fill="#0D4372"/><rect x="60.00" y="252" width="60.50" height="8" fill="#6B3C00"/><rect x="120.00" y="252" width="60.50" height="8" fill="#205022"/><rect x="180.00" y="252" width="60.50" height="8" fill="#831311"/><rect x="240.00" y="252" width="60.50" height="8" fill="#5B176D"/><rect x="300.00" y="252" width="60.50" height="8" fill="#7A6A00"/><rect x="360.00" y="252" width="60.50" height="8" fill="#00575B"/><rect x="420.00" y="252" width="60.50" height="8" fill="#83134C"/><rect x="480.00" y="252" width="60.50" height="8" fill="#4A2C20"/><rect x="540.00" y="252" width="60.50" height="8" fill="#3B3B3B"/><rect x="600.00" y="252" width="60.50" height="8" fill="#4C5300"/><rect x="660.00" y="252" width="60.50" height="8" fill="#1A237E"/><rect x="720.00" y="252" width="60.50" height="8" fill="#004D40"/><rect x="780.00" y="252" width="60.50" height="8" fill="#5C1010"/><rect x="840.00" y="252" width="60.50" height="8" fill="#102027"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="56" y="108" font-size="46" font-weight="700" fill="#f5f6fa">Paleta 16 cores</text>
+<text x="58" y="146" font-size="19" fill="#9aa0b4">mais opções no pincel do Camunda Modeler</text>
+<rect x="56" y="174" width="232" height="32" rx="16" fill="#1f2333" stroke="#2f3550"/>
+<text x="172" y="195" font-size="14" fill="#d6d9e6" text-anchor="middle">de 6 para 16 · mesmo popup</text>
+</g>
+<g><rect x="620" y="32" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#22242C" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></g>
+<g><rect x="672" y="32" width="40" height="40" rx="8" fill="#BBDEFB" stroke="#0D4372" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.08s" repeatCount="indefinite"/></g>
+<g><rect x="724" y="32" width="40" height="40" rx="8" fill="#FFE0B2" stroke="#6B3C00" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.16s" repeatCount="indefinite"/></g>
+<g><rect x="776" y="32" width="40" height="40" rx="8" fill="#C8E6C9" stroke="#205022" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.24s" repeatCount="indefinite"/></g>
+<g><rect x="620" y="84" width="40" height="40" rx="8" fill="#FFCDD2" stroke="#831311" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.32s" repeatCount="indefinite"/></g>
+<g><rect x="672" y="84" width="40" height="40" rx="8" fill="#E1BEE7" stroke="#5B176D" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.40s" repeatCount="indefinite"/></g>
+<g><rect x="724" y="84" width="40" height="40" rx="8" fill="#FFF9C4" stroke="#7A6A00" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.48s" repeatCount="indefinite"/></g>
+<g><rect x="776" y="84" width="40" height="40" rx="8" fill="#B2EBF2" stroke="#00575B" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.56s" repeatCount="indefinite"/></g>
+<g><rect x="620" y="136" width="40" height="40" rx="8" fill="#F8BBD0" stroke="#83134C" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.64s" repeatCount="indefinite"/></g>
+<g><rect x="672" y="136" width="40" height="40" rx="8" fill="#D7CCC8" stroke="#4A2C20" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.72s" repeatCount="indefinite"/></g>
+<g><rect x="724" y="136" width="40" height="40" rx="8" fill="#E0E0E0" stroke="#3B3B3B" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.80s" repeatCount="indefinite"/></g>
+<g><rect x="776" y="136" width="40" height="40" rx="8" fill="#F0F4C3" stroke="#4C5300" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.88s" repeatCount="indefinite"/></g>
+<g><rect x="620" y="188" width="40" height="40" rx="8" fill="#C5CAE9" stroke="#1A237E" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.96s" repeatCount="indefinite"/></g>
+<g><rect x="672" y="188" width="40" height="40" rx="8" fill="#B2DFDB" stroke="#004D40" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.04s" repeatCount="indefinite"/></g>
+<g><rect x="724" y="188" width="40" height="40" rx="8" fill="#F5C6C6" stroke="#5C1010" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.12s" repeatCount="indefinite"/></g>
+<g><rect x="776" y="188" width="40" height="40" rx="8" fill="#CFD8DC" stroke="#102027" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.20s" repeatCount="indefinite"/></g>
+</svg>
